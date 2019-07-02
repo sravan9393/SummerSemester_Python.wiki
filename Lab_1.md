@@ -1,7 +1,7 @@
 # Python and Deep learning programming LAB-1
 
 ### Team members
-Sindhusha Tiyyagura    CLASS ID: 37    
+Sindhusha Tiyyagura    CLASS ID: 39    
 Pradeepika Kolluru        CLASS ID: 15   
 Sravan Kumar Pagadala    CLASS ID: 31    
 
